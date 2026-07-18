@@ -1,0 +1,17 @@
+{{- if .Values.postgres.enabled }}
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "lab.fullname" . }}-postgres-init
+  namespace: {{ include "lab.namespace" . }}
+  labels:
+    {{- include "lab.labels" . | nindent 4 }}
+    app.kubernetes.io/component: postgres
+data:
+  01-simulators.sql: |
+{{- range .Values.postgres.initDatabases }}
+    CREATE USER {{ .user }} WITH PASSWORD '{{ .password }}';
+    CREATE DATABASE {{ .database }} OWNER {{ .user }};
+
+{{- end }}
+{{- end }}

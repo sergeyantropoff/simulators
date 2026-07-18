@@ -1,0 +1,14 @@
+apiVersion: v2
+name: api-simulators-lab
+description: Laboratory stack — Proxmox, oVirt, VMware and OpenStack API simulators
+type: application
+version: 0.1.0
+appVersion: "latest"
+keywords:
+  - simulators
+  - proxmox
+  - ovirt
+  - vmware
+  - openstack
+maintainers:
+  - name: inecs
