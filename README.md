@@ -30,7 +30,7 @@ Images: `inecs/proxmox-api-simulator`, `inecs/ovirt-api-simulator`,
 Postgres data lives in the Compose volume `postgres-data`.
 
 ```bash
-cd /Users/inecs/Разработка/simulators
+cd /Users/inecs/Develop/SIMULATORS/lab
 make help
 make up          # pull → migrate → apps → seed; prints URLs
 make urls        # print Compose endpoints again

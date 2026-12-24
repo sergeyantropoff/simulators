@@ -1,7 +1,7 @@
 # Self-contained lab stack: Proxmox + oVirt + VMware + OpenStack
 # One PostgreSQL, four databases. No sibling source trees required.
 #
-#   cd /Users/inecs/Разработка/simulators
+#   cd /Users/inecs/Develop/SIMULATORS/lab
 #   docker compose pull
 #   docker compose up -d
 #
